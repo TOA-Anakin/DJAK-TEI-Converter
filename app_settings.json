@@ -1,0 +1,76 @@
+{
+    "scholar_name": "Scholar",
+    "theme": "light",
+    "projects_path": "projects",
+    "global_edition_ids": {
+        "01": {
+            "M": "M",
+            "Sr": "Sr",
+            "St": "St",
+            "W": "W",
+            "DJAK03": "DJAK03"
+        },
+        "02": {
+            "DJAK03": "DJAK03",
+            "T1619": "T1619"
+        },
+        "03": {
+            "B": "B",
+            "S": "St",
+            "T": "T",
+            "W": "W",
+            "DJAK03": "DJAK03"
+        },
+        "04": {
+            "Nov": "Nov",
+            "Sr": "Sr",
+            "St": "St",
+            "DJAK03": "DJAK03"
+        },
+        "05": {
+            "Šk": "Šk",
+            "RKP": "RKP",
+            "T1663": "T1663",
+            "T1631": "T1631",
+            "DJAK03": "DJAK03"
+        },
+        "06": {
+            "DJAK03": "DJAK03",
+            "St": "St"
+        },
+        "07": {
+            "Nov": "Nov",
+            "Souček": "Souček",
+            "T1624": "T1624",
+            "DJAK03": "DJAK03"
+        },
+        "08": {
+            "A": "T1663",
+            "L": "T1633",
+            "V": "W",
+            "DJAK03": "DJAK03"
+        },
+        "09": {
+            "DJAK03": "DJAK03",
+            "T1632": "T1632"
+        },
+        "10": {
+            "DJAK03": "DJAK03",
+            "T1650": "T1650"
+        }
+    },
+    "global_default_witnesses": {
+        "01": "St",
+        "02": "T1619",
+        "03": "B",
+        "04": "St",
+        "05": "DJAK03",
+        "06": "St",
+        "07": "T1624",
+        "08": "T1663",
+        "09": "T1632",
+        "10": "T1650"
+    },
+    "global_pb_pe_ed": "DJAK03",
+    "use_ai": false
+}

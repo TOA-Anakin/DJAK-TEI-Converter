@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+
+# Flet
+.flet/
+storage/
+
+# Project Data
+projects/*
+!projects/.gitkeep
+
+# Build Artifacts
+build/
+dist/
+Release/
+*.spec
+*.zip
+*.exe
